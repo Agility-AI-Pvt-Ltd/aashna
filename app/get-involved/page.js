@@ -1,5 +1,6 @@
-import Image from "next/image";
+import Link from "next/link";
 import Icon from "@/components/Icon";
+import Art from "@/components/Art";
 import VolunteerForm from "@/components/VolunteerForm";
 
 export const metadata = {
@@ -12,46 +13,53 @@ export default function GetInvolvedPage() {
     <>
       <section className="page-head">
         <div className="wrap">
+          <Art name="dog" className="ph-art dog" />
+          <p className="eyebrow">Volunteer, foster, adopt</p>
           <h1>Get involved</h1>
           <p className="lede">Hands, skills and time keep the shelter going too.</p>
         </div>
       </section>
 
       <section className="sec" style={{ paddingTop: "1.5rem" }}>
-        <div className="wrap">
-          <figure className="photo-card" style={{ marginBottom: "1.2rem" }}>
-            <Image
-              src="/team.jpg"
-              alt="Aashna team and volunteers heading out together with supplies"
-              width={1200}
-              height={700}
-              style={{ width: "100%", height: 340, objectFit: "cover" }}
-            />
-            <figcaption>Our team out on a community round in Noida.</figcaption>
-          </figure>
-        </div>
         <div className="wrap inv-grid">
           <VolunteerForm />
-          <div className="foster">
-            <h3>Foster or adopt</h3>
-            <p>
-              Open your home to a recovering animal for a few weeks, or for good.
-              Message us and we will tell you who is ready.
-            </p>
-            <a
-              className="btn"
-              href="https://wa.me/919053224341?text=Hi%2C%20I%20would%20like%20to%20foster%20or%20adopt%20an%20animal%20from%20Aashna."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Ask about adoption
-            </a>
+          <div className="side">
+            <div className="foster">
+              <span className="icon-tile">
+                <Icon name="home" />
+              </span>
+              <h3>Foster or adopt</h3>
+              <p>
+                Open your home to a recovering animal for a few weeks, or for
+                good. Message us and we will tell you who is ready.
+              </p>
+              <a
+                className="btn"
+                href="https://wa.me/919053224341?text=Hi%2C%20I%20would%20like%20to%20foster%20or%20adopt%20an%20animal%20from%20Aashna."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ask about adoption
+              </a>
+            </div>
+            <div className="short">
+              <h3>Short on time?</h3>
+              <p>
+                A donation helps cover food, medicines and treatment for the
+                animals in our care.
+              </p>
+              <Link className="btn btn-accent" href="/donate">
+                <Icon name="heart" />
+                Donate instead
+              </Link>
+            </div>
           </div>
         </div>
       </section>
 
       <section className="sec" style={{ paddingTop: 0 }}>
         <div className="wrap">
+          <p className="eyebrow">Find us</p>
           <h2 style={{ marginBottom: "1.6rem" }}>Visit or contact us</h2>
           <div className="contact-grid">
             <ul className="contacts">

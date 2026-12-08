@@ -1,14 +1,15 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Icon from "./Icon";
 
 const ROLES = [
-  "Feeding",
-  "Rescue support",
-  "Transport",
-  "Fundraising",
-  "Social media",
-  "Awareness drives",
+  { value: "Feeding", icon: "food" },
+  { value: "Rescue support", icon: "paw" },
+  { value: "Transport", icon: "truck" },
+  { value: "Fundraising", icon: "heart" },
+  { value: "Social media", icon: "camera" },
+  { value: "Awareness drives", icon: "mega" },
 ];
 
 const PHONE = "919053224341";
@@ -36,22 +37,30 @@ export default function VolunteerForm() {
         <legend>Pick what you would like to help with</legend>
         {ROLES.map((role, i) => {
           const id = `r${i + 1}`;
-          const checked = selected.includes(role);
+          const checked = selected.includes(role.value);
           return (
-            <div className="role" key={role}>
+            <div className="role" key={role.value}>
               <input
                 type="checkbox"
                 id={id}
-                value={role}
+                value={role.value}
                 checked={checked}
-                onChange={() => toggle(role)}
+                onChange={() => toggle(role.value)}
               />
-              <label htmlFor={id}>{role}</label>
+              <label htmlFor={id}>
+                <Icon name={role.icon} />
+                {role.value}
+              </label>
             </div>
           );
         })}
       </fieldset>
-      <a className="btn btn-primary" href={href} target="_blank" rel="noopener noreferrer">
+      <a
+        className="btn btn-primary"
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Send on WhatsApp
       </a>
       <p className="small">

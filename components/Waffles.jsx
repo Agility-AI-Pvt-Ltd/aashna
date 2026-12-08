@@ -1,6 +1,7 @@
 "use client";
 
 import Reveal from "./Reveal";
+import Icon from "./Icon";
 
 function MiniWaffle({ units }) {
   const full = Math.floor(units);
@@ -13,14 +14,7 @@ function MiniWaffle({ units }) {
 
 export default function Waffles() {
   const cells = Array.from({ length: 100 }, (_, i) => (
-    <i
-      key={i}
-      className="on"
-      style={{
-        background: i < 10 ? "var(--arches)" : undefined,
-        transitionDelay: `${i * 12}ms`,
-      }}
-    />
+    <i key={i} className="on" style={{ transitionDelay: `${i * 12}ms` }} />
   ));
 
   return (
@@ -62,19 +56,19 @@ export default function Waffles() {
           <p className="sub" style={{ margin: 0 }}>
             Each square is 100 animals
           </p>
-          <div className="mw" style={{ "--c": "var(--rausch)" }}>
+          <div className="mw" style={{ "--c": "var(--brand)" }}>
             <span>Rescued</span>
             <MiniWaffle units={10} />
           </div>
-          <div className="mw" style={{ "--c": "var(--rausch)" }}>
+          <div className="mw" style={{ "--c": "var(--brand)" }}>
             <span>Treated</span>
             <MiniWaffle units={10} />
           </div>
-          <div className="mw" style={{ "--c": "var(--babu)" }}>
+          <div className="mw" style={{ "--c": "var(--teal)" }}>
             <span>Sterilised</span>
             <MiniWaffle units={1.5} />
           </div>
-          <div className="mw" style={{ "--c": "var(--babu)" }}>
+          <div className="mw" style={{ "--c": "var(--teal)" }}>
             <span>Adopted</span>
             <MiniWaffle units={1} />
           </div>
@@ -82,20 +76,34 @@ export default function Waffles() {
       </Reveal>
       <Reveal className="panel">
         <h3>Vaccination at scale</h3>
-        <p className="sub">
-          10,000+ vaccinated, ten times the number rescued. Each square is 100 animals.
-        </p>
+        <b className="big-num">10,000+</b>
+        <p className="sub">Ten times the number rescued. Each square is 100 animals.</p>
         <div className="waffle-wrap">
           <div
             className="waffle"
-            aria-label="100 squares, each 100 vaccinated animals. 10 squares mark the number of animals rescued for comparison."
+            role="img"
+            aria-label="100 squares, each standing for 100 vaccinated animals."
           >
             {cells}
           </div>
-          <div className="legend">
-            <span style={{ "--c": "var(--babu)" }}>Vaccinated</span>
-            <span style={{ "--c": "var(--arches)" }}>Rescued, for comparison</span>
-          </div>
+        </div>
+        <p className="sub cmp-note">Rescued in the same period, for comparison</p>
+        <div
+          className="mw"
+          style={{ "--c": "var(--amber)", gridTemplateColumns: "1fr" }}
+          role="img"
+          aria-label="10 squares, each standing for 100 rescued animals."
+        >
+          <MiniWaffle units={10} />
+        </div>
+        <div className="panel-note">
+          <span className="icon-tile">
+            <Icon name="shield" />
+          </span>
+          <p>
+            <b>Why it matters.</b> Vaccination protects animals, and the people
+            around them, from preventable disease.
+          </p>
         </div>
       </Reveal>
     </div>

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Icon from "@/components/Icon";
+import Art from "@/components/Art";
 import Counter from "@/components/Counter";
 import Stats from "@/components/Stats";
 
@@ -14,6 +15,8 @@ export default function PartnerPage() {
     <>
       <section className="page-head">
         <div className="wrap">
+          <Art name="dog" className="ph-art dog" />
+          <p className="eyebrow">For companies and foundations</p>
           <h1>Partner with Aashna</h1>
           <p className="lede">
             For CSR teams, foundations and animal welfare funders who want
@@ -21,7 +24,7 @@ export default function PartnerPage() {
           </p>
           <div className="hero-actions">
             <a
-              className="btn btn-primary"
+              className="btn btn-accent"
               href="mailto:rahulmalikvs@gmail.com?subject=Partnership%20enquiry%3A%20Aashna%20by%20Rahul"
             >
               Request a partnership proposal
@@ -208,15 +211,17 @@ export default function PartnerPage() {
               <li>
                 <div>
                   <b>A clear proposal</b>
-                  <span>Scope, budget, timelines and the outcomes we will report.</span>
+                  <span>
+                    Scope, budget, timelines and the outcomes we will report.
+                  </span>
                 </div>
               </li>
               <li>
                 <div>
                   <b>Regular updates</b>
                   <span>
-                    Numbers, photos and individual animal stories from the work you
-                    fund.
+                    Numbers, photos and individual animal stories from the work
+                    you fund.
                   </span>
                 </div>
               </li>
@@ -229,7 +234,9 @@ export default function PartnerPage() {
               <li>
                 <div>
                   <b>Shelter visits</b>
-                  <span>See the work yourself at our shelter in Sector 70, Noida.</span>
+                  <span>
+                    See the work yourself at our shelter in Sector 70, Noida.
+                  </span>
                 </div>
               </li>
               <li>
@@ -263,7 +270,7 @@ export default function PartnerPage() {
                   </td>
                 </tr>
                 <tr>
-                  <td>Own shelter</td>
+                  <td>Dedicated shelter</td>
                   <td>
                     <span className="chip chip-ok">Sector 70, Noida</span>
                   </td>
@@ -329,11 +336,16 @@ export default function PartnerPage() {
             </li>
             <li>
               <h3>Get a proposal</h3>
-              <p>We send scope, costs, timelines and the outcomes we will report.</p>
+              <p>
+                We send scope, costs, timelines and the outcomes we will report.
+              </p>
             </li>
             <li>
               <h3>Track the impact</h3>
-              <p>Receive updates, visit the shelter and get a utilisation statement.</p>
+              <p>
+                Receive updates, visit the shelter and get a utilisation
+                statement.
+              </p>
             </li>
           </ol>
           <div className="cta" style={{ marginTop: "2rem" }}>

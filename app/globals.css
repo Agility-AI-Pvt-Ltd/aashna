@@ -601,3 +601,8 @@ h1:focus{outline:none}
   .fill{width:var(--w)}
   .waffle i{transform:none;opacity:1}
 }
+
+/* Remaining inner-page polish */
+.legend{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.9rem;color:var(--muted);font-weight:600}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.legend span::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c)}

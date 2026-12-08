@@ -33,7 +33,7 @@ function fallbackCopy(text) {
   document.body.removeChild(a);
 }
 
-export default function CopyButton({ value }) {
+export default function CopyButton({ value, label }) {
   const [done, setDone] = useState(false);
 
   async function onCopy() {
@@ -59,6 +59,7 @@ export default function CopyButton({ value }) {
     <button
       type="button"
       className={`copy${done ? " done" : ""}`}
+      aria-label={label || `Copy ${value}`}
       onClick={onCopy}
     >
       {done ? "Copied" : "Copy"}

@@ -1,4 +1,5 @@
 import Icon from "@/components/Icon";
+import Art from "@/components/Art";
 
 export const metadata = {
   title: "Our work | Aashna by Rahul",
@@ -11,6 +12,8 @@ export default function WorkPage() {
     <>
       <section className="page-head">
         <div className="wrap">
+          <Art name="cat" className="ph-art cat" />
+          <p className="eyebrow">What we do</p>
           <h1>Our work</h1>
           <p className="lede">
             From the first rescue call to a new home, we stay with each animal
@@ -21,20 +24,17 @@ export default function WorkPage() {
 
       <section className="sec" style={{ paddingTop: "1.5rem" }}>
         <div className="wrap">
+          <h2 className="group-label">Rescue and care</h2>
           <div className="cards">
             <div className="card">
               <span className="icon-tile c-r">
                 <Icon name="truck" />
               </span>
               <h3>Rescue</h3>
-              <p>Reaching injured, sick and stranded animals and bringing them to safety.</p>
-            </div>
-            <div className="card">
-              <span className="icon-tile c-k">
-                <Icon name="food" />
-              </span>
-              <h3>Feeding</h3>
-              <p>Regular meals for animals at the shelter and in the community.</p>
+              <p>
+                Reaching injured, sick and stranded animals and bringing them to
+                safety.
+              </p>
             </div>
             <div className="card">
               <span className="icon-tile c-b">
@@ -44,11 +44,22 @@ export default function WorkPage() {
               <p>Veterinary care, medicines and recovery support.</p>
             </div>
             <div className="card">
-              <span className="icon-tile c-p">
-                <Icon name="shield" />
+              <span className="icon-tile c-r">
+                <Icon name="home" />
               </span>
-              <h3>Sterilisation</h3>
-              <p>Humane population control that keeps street animals healthier.</p>
+              <h3>Shelter</h3>
+              <p>A clean, safe place for animals who are not ready to go back.</p>
+            </div>
+          </div>
+
+          <h2 className="group-label">Everyday and prevention</h2>
+          <div className="cards">
+            <div className="card">
+              <span className="icon-tile c-k">
+                <Icon name="food" />
+              </span>
+              <h3>Feeding</h3>
+              <p>Regular meals for animals at the shelter and in the community.</p>
             </div>
             <div className="card">
               <span className="icon-tile c-a">
@@ -58,18 +69,24 @@ export default function WorkPage() {
               <p>Protecting animals, and the people around them, from disease.</p>
             </div>
             <div className="card">
-              <span className="icon-tile c-r">
-                <Icon name="home" />
+              <span className="icon-tile c-p">
+                <Icon name="shield" />
               </span>
-              <h3>Shelter</h3>
-              <p>A clean, safe place for animals who are not ready to go back.</p>
+              <h3>Sterilisation</h3>
+              <p>Humane population control that keeps street animals healthier.</p>
             </div>
+          </div>
+
+          <h2 className="group-label">Homes and community</h2>
+          <div className="cards">
             <div className="card">
               <span className="icon-tile c-b">
                 <Icon name="heart" />
               </span>
               <h3>Adoption and fostering</h3>
-              <p>Loving homes and temporary foster families for recovered animals.</p>
+              <p>
+                Loving homes and temporary foster families for recovered animals.
+              </p>
             </div>
             <div className="card">
               <span className="icon-tile c-k">
@@ -86,6 +103,7 @@ export default function WorkPage() {
               <p>Working with other veterinary professionals on complex cases.</p>
             </div>
           </div>
+
           <div className="reach">
             <div className="card">
               <span className="icon-tile c-r">
@@ -111,8 +129,12 @@ export default function WorkPage() {
         </div>
       </section>
 
-      <section className="sec" style={{ paddingTop: 0 }}>
+      <section
+        className="sec band"
+        style={{ marginBottom: "clamp(3rem,7vw,5rem)" }}
+      >
         <div className="wrap">
+          <p className="eyebrow">Inside the shelter</p>
           <h2 style={{ marginBottom: "1.8rem" }}>A typical day at Aashna</h2>
           <ol className="day-steps">
             <li>
@@ -123,14 +145,17 @@ export default function WorkPage() {
             <li>
               <span className="when">Next</span>
               <h3>First treatment</h3>
-              <p>Animals who need care get their first medical treatment of the day.</p>
+              <p>
+                Animals who need care get their first medical treatment of the
+                day.
+              </p>
             </li>
             <li>
               <span className="when">Then</span>
               <h3>A clean shelter</h3>
               <p>
-                Staff clean the whole shelter, inside and out, so no bachha sits in
-                a dirty or unhealthy space.
+                Staff clean the whole shelter, inside and out, so no bachha sits
+                in a dirty or unhealthy space.
               </p>
             </li>
           </ol>
@@ -172,7 +197,10 @@ export default function WorkPage() {
             <div className="freedom">
               <span className="n">5</span>
               <h3>Freedom from fear and distress</h3>
-              <p>Shelter, protection and kindness, so animals can live without fear.</p>
+              <p>
+                Shelter, protection and kindness, so animals can live without
+                fear.
+              </p>
             </div>
           </div>
           <p className="source-note">
@@ -187,6 +215,32 @@ export default function WorkPage() {
             . The Five Freedoms were first set out by the UK Farm Animal Welfare
             Council.
           </p>
+        </div>
+      </section>
+
+      <section className="sec" style={{ paddingTop: 0 }}>
+        <div className="wrap">
+          <div className="cta">
+            <div>
+              <h2>Seen an animal that needs help?</h2>
+              <p className="lede" style={{ margin: ".7rem 0 0" }}>
+                Message us on WhatsApp with the location, and a photo if you can.
+              </p>
+            </div>
+            <div className="cta-actions">
+              <a
+                className="btn btn-primary"
+                href="https://wa.me/919053224341?text=Hi%2C%20I%20found%20an%20animal%20that%20needs%20help."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Report on WhatsApp
+              </a>
+              <a className="btn btn-outline" href="tel:+919053224341">
+                Call +91 90532 24341
+              </a>
+            </div>
+          </div>
         </div>
       </section>
     </>
